@@ -1,6 +1,8 @@
+using UnityEngine;
+
 namespace Code.LiHoYo.UI
 {
-    public class UIManager
+    public class UIManager: MonoBehaviour
     {
     }
 }

@@ -3,8 +3,8 @@ namespace Code.LiHoYo.UI.Interface
     /// <summary>
     /// 读写接口
     /// </summary>
-    public interface IReadWriteableProperty: IProperty
+    public interface IReadWriteableProperty<T>: IProperty<T>
     {
-        public void ForceNotify();
+        new T Value { get; set; }
     }
 }
