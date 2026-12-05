@@ -1,6 +1,6 @@
 using System;
-using Code.Editor.UI.Attribute;
 using Code.LiHoYo.UI.Data.EnumDefine;
+using Editor.UI.Attribute;
 using UnityEngine;
 
 namespace Code.LiHoYo.UI.Data

@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Code.Editor.UI.Attribute
+namespace Editor.UI.Attribute
 {
     [AttributeUsage(AttributeTargets.Field, Inherited = true, AllowMultiple = false)]
     public class ShowIfAttribute : PropertyAttribute

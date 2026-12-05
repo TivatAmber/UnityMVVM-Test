@@ -1,9 +1,9 @@
 using System.Reflection;
-using Code.Editor.UI.Attribute;
+using Editor.UI.Attribute;
 using UnityEditor;
 using UnityEngine;
 
-namespace Code.Editor.UI.Drawer
+namespace Editor.UI.Drawer
 {
     [CustomPropertyDrawer(typeof(ShowIfAttribute))]
     public class ShowIfDrawer : PropertyDrawer
